@@ -1,0 +1,43 @@
+<div class="container my-5 d-flex justify-content-center">
+  <div class="col-md-7">
+
+    <!-- HEADER VERDE -->
+    <div class="ticket-header text-center">
+      <i class="bi bi-check-circle-fill fs-1"></i>
+      <h3 class="mt-2">Abono Registrado</h3>
+    </div>
+
+    <!-- CUERPO -->
+    <div class="card shadow-sm p-4 text-center">
+
+      <img src="assets/img/logo.jpeg" width="120" class="mb-4">
+
+      <div class="row text-start mb-4">
+        <div class="col-6 fw-semibold">Nombre</div>
+        <div class="col-6">Lirio Azael Gular Jimenez</div>
+
+        <div class="col-6 fw-semibold">Folio</div>
+        <div class="col-6">ORD-2025-0847</div>
+
+        <div class="col-6 fw-semibold">Fecha</div>
+        <div class="col-6">05 feb 2026</div>
+
+        <div class="col-6 fw-semibold">Método</div>
+        <div class="col-6">Efectivo</div>
+      </div>
+
+      <!-- BOTONES -->
+      <div class="d-flex justify-content-center gap-4">
+        <button class="btn btn-success px-4">
+          Nuevo Abono
+        </button>
+
+        <button class="btn btn-primary px-4" (click)="imprimir()">
+          Imprimir Ticket
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+</div>

@@ -1,0 +1,19 @@
+.receta-header {
+  background: linear-gradient(135deg, #7b3fe4, #9f2f8c);
+  padding: 20px;
+  border-radius: 10px 10px 0 0;
+}
+
+.section-title {
+  background-color: #9f2f8c;
+  color: white;
+  padding: 8px;
+  margin-top: 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.receta-card {
+    font-size: 13px;
+}

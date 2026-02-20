@@ -1,0 +1,38 @@
+.plan-header {
+  background: linear-gradient(135deg, #9f2f8c, #b84cff);
+  border-radius: 8px;
+}
+
+.section-title {
+  background-color: #9f2f8c;
+  color: black;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.plan-option {
+  border: 1px solid #ddd;
+  padding: 30px 20px 12px 25px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+
+.plan-option.active {
+  border-color: #9f2f8c;
+  background-color: #f7e6ff;
+}
+
+.text-purple {
+  color: #9f2f8c;
+}
+
+.btn-purple-light {
+  background-color: #9f2f8c;
+  color: white;
+  border: none;
+}
+

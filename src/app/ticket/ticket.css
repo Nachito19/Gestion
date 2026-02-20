@@ -1,0 +1,14 @@
+.ticket-header {
+  background-color: #0a9f2e;
+  color: white;
+  padding: 30px;
+  border-radius: 10px 10px 0 0;
+}
+
+.ticket-header i {
+  font-size: 3rem;
+}
+
+.card {
+  border-radius: 0 0 10px 10px;
+}

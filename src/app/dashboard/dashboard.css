@@ -1,0 +1,7 @@
+.card {
+  border-radius: 12px;
+}
+
+.row.mb-4 .card {
+  height: 100%;
+}

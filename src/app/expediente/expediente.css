@@ -1,0 +1,48 @@
+
+.tabs-container {
+  display: flex;
+  gap: 80px; /* MÁS separación */
+  margin-bottom: 30px;
+}
+
+.active-tab {
+  background-color: #b83da3 !important;
+  box-shadow: 0 6px 16px rgba(159, 47, 140, 0.4);
+}
+
+
+
+.btn-purple-light {
+  background-color: #9f2f8c;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 14px;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(159, 47, 140, 0.25);
+  transition: all 0.3s ease;
+}
+
+
+.btn-purple-light:hover {
+  background-color: #b83da3;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(159, 47, 140, 0.35);
+}
+
+
+.btn-purple-light:active {
+  transform: scale(0.98);
+}
+
+.progress {
+  border-radius: 10px;
+}
+
+.progress-bar {
+  border-radius: 10px;
+}
+
+.card.bg-light {
+  border-radius: 14px;
+}

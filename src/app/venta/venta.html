@@ -1,0 +1,92 @@
+<div class="container my-4">
+    <!-- ENCABEZADO -->
+    <div class="card shadow-sm mb-4">
+        <div class="pos-header d-flex justify-content-between align-items-center px-4 py-2">
+            <h5 class="mb-0 text-black">Punto de Venta</h5>
+            <span class="text-black fw-bold">Óptica JOMA</span>
+        </div>
+    </div>
+    <div class="card shadow-sm mb-4 p-3">
+        <h6 class="section-title">
+            <i class="bi bi-card-text"></i>
+            Vincular receta
+        </h6>
+        <div class="row align-items-center">
+            <div class="col-md-4">
+                <label class="form-label">Paciente</label>
+                <input class="form-control form-control-sm" placeholder="Buscar Paciente" />
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label">Receta</label>
+                <select class="form-select form-select-sm">
+                    <option>Astigmatismo</option>
+                    <option>Miopía</option>
+                    <option>Sin receta</option>
+                </select>
+            </div>
+
+            <div class="col-md-4 mt-3 mt-md-0">
+                <button class="btn btn-outline-purple w-100">Ver Receta Completa</button>
+            </div>
+        </div>
+    </div>
+    <div class="card shadow-sm mb-4 p-3">
+        <h6 class="section-title">
+            <i class="bi bi-upc"></i>
+            Agregar Producto
+        </h6>
+
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label>Código de barra / Buscar</label>
+                <input class="form-control form-control-sm" placeholder="Buscar producto" />
+            </div>
+
+            <div class="col-md-5">
+                <label>Categoría</label>
+                <select class="form-select form-select-sm">
+                    <option>Armazon</option>
+                    <option>Lentes</option>
+                    <option>Tratamientos</option>
+                </select>
+            </div>
+        </div>
+
+        <small class="text-muted">Tratamientos rápidos</small>
+
+        <div class="d-flex gap-2 flex-wrap mt-2">
+            <button class="btn btn-outline-primary btn-sm">+ Antirreflejante</button>
+            <button class="btn btn-outline-primary btn-sm">+ Blue Ray</button>
+            <button class="btn btn-outline-primary btn-sm">+ Fotocromático</button>
+            <button class="btn btn-outline-primary btn-sm">+ Filtro Solar</button>
+        </div>
+    </div>
+    <div class="card shadow-sm p-3">
+        <h6 class="section-title">
+            <i class="bi bi-cart3"></i>
+            Resumen de Venta
+        </h6>
+
+        <div class="d-flex justify-content-between mb-2">
+            <span>Sub Total</span>
+            <strong>$3,570</strong>
+        </div>
+
+        <div class="border p-3 mb-2">
+            <label class="form-label">% Descuento</label>
+            <div class="d-flex gap-2">
+                <input class="form-control form-control-sm" placeholder="%" />
+                <input class="form-control form-control-sm" placeholder="$" />
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between mt-3">
+            <span>Total</span>
+            <strong>$3,270</strong>
+        </div>
+    </div>
+    <div class="d-flex justify-content-center mt-4">
+        <button class="btn btn-purple-light px-5" routerLink="/pago">Vender</button>
+    </div>
+</div>

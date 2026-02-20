@@ -1,0 +1,23 @@
+.caja-header {
+  background: linear-gradient(135deg, #9f2f8c, #b84cff);
+  border-radius: 8px;
+}
+
+.section-title {
+  background-color: #9f2f8c;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.btn-purple-light {
+  background-color: #9f2f8c;
+  color: white;
+  border: none;
+}
+
+.btn-purple-light:hover {
+  background-color: #d100d1;
+}

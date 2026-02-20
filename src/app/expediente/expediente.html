@@ -1,0 +1,345 @@
+<div class="container-fluid p-4">
+    <div class="row">
+        <!-- PERFIL -->
+        <div class="col-md-3 d-flex flex-column gap-3">
+            <div class="card shadow-sm text-center">
+                <div class="card-body">
+                    <i class="bi bi-person-square fs-1 text-secondary mb-3"></i>
+                    <h5 class="mb-2">Ana Martínez</h5>
+                    <span class="badge bg-success">Usuario Activo</span>
+                </div>
+            </div>
+
+            <div class="card shadow-sm">
+                <div class="card-body d-flex gap-3">
+                    <i class="bi bi-person fs-4 text-primary"></i>
+                    <div>
+                        <small class="text-muted">Edad</small>
+                        <p class="mb-0">40 años</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card shadow-sm">
+                <div class="card-body d-flex gap-3">
+                    <i class="bi bi-telephone fs-4 text-primary"></i>
+                    <div>
+                        <small class="text-muted">Teléfono</small>
+                        <p class="mb-0">938 667 8978</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card shadow-sm">
+                <div class="card-body d-flex gap-3">
+                    <i class="bi bi-envelope fs-4 text-primary"></i>
+                    <div>
+                        <small class="text-muted">Correo</small>
+                        <p class="mb-0">ana@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card shadow-sm">
+                <div class="card-body d-flex gap-3">
+                    <i class="bi bi-calendar-check fs-4 text-primary"></i>
+                    <div>
+                        <small class="text-muted">Última visita</small>
+                        <p class="mb-0">9 de febrero</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENIDO DERECHO -->
+        <div class="col-md-9">
+            <!-- BOTONES -->
+            <div class="tabs-container mb-5">
+                <button
+                    class="btn btn-purple-light"
+                    [class.active-tab]="seccionActiva === 'historial'"
+                    (click)="cambiarSeccion('historial')"
+                >
+                    <i class="bi bi-journal-medical me-2"></i>
+                    Historial clínico
+                </button>
+
+                <button
+                    class="btn btn-purple-light"
+                    [class.active-tab]="seccionActiva === 'compras'"
+                    (click)="cambiarSeccion('compras')"
+                >
+                    <i class="bi bi-cart-check me-2"></i>
+                    Compras
+                </button>
+
+                <button
+                    class="btn btn-purple-light"
+                    [class.active-tab]="seccionActiva === 'estado'"
+                    (click)="cambiarSeccion('estado')"
+                >
+                    <i class="bi bi-cash-coin me-2"></i>
+                    Estado de cuenta
+                </button>
+            </div>
+
+            <!-- HISTORIAL -->
+            <div *ngIf="seccionActiva === 'historial'">
+                <div class="card shadow-sm p-4">
+                    <!-- HEADER -->
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h4 class="mb-0">
+                            <i class="bi bi-journal-medical me-2"></i>
+                            Historial Clínico
+                        </h4>
+
+                        <button class="btn btn-primary" routerLink="/receta">
+                            <i class="bi bi-plus-lg me-1"></i>
+                            Nueva Receta
+                        </button>
+                    </div>
+
+                    <!-- RECETA -->
+                    <div class="card mb-4 border-0 bg-light p-3">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h6 class="mb-0">
+                                <i class="bi bi-eye me-2 text-primary"></i>
+                                Receta del 9 de diciembre de 2025
+                            </h6>
+
+                            <span class="badge bg-primary">Más reciente</span>
+                        </div>
+
+                        <div class="row">
+                            <!-- OJO DERECHO -->
+                            <div class="col-md-6">
+                                <div class="p-3 bg-white rounded shadow-sm">
+                                    <h6 class="text-muted">OJO DERECHO (OD)</h6>
+                                    <p class="mb-1">Esfera: <strong>-2.75</strong></p>
+                                    <p class="mb-1">Cilindro: <strong>-0.75</strong></p>
+                                    <p class="mb-0">Eje: <strong>180°</strong></p>
+                                </div>
+                            </div>
+
+                            <!-- OJO IZQUIERDO -->
+                            <div class="col-md-6">
+                                <div class="p-3 bg-white rounded shadow-sm">
+                                    <h6 class="text-muted">OJO IZQUIERDO (OI)</h6>
+                                    <p class="mb-1">Esfera: <strong>-3.00</strong></p>
+                                    <p class="mb-1">Cilindro: <strong>-0.50</strong></p>
+                                    <p class="mb-0">Eje: <strong>175°</strong></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr />
+
+                        <div class="mb-2"><strong>Adición:</strong> +1.50 &nbsp;&nbsp; <strong>DP:</strong> 63 mm</div>
+
+                        <hr />
+
+                        <div>
+                            <h6 class="text-muted">Observaciones</h6>
+                            <p class="mb-0">
+                                Paciente refiere fatiga visual al trabajar en computadora. Se recomienda lentes con
+                                filtro de luz azul.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- RECETA -->
+                    <div class="card mb-4 border-0 bg-light p-3">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h6 class="mb-0">
+                                <i class="bi bi-eye me-2 text-primary"></i>
+                                Receta del 9 de diciembre de 2025
+                            </h6>
+                        </div>
+
+                        <div class="row">
+                            <!-- OJO DERECHO -->
+                            <div class="col-md-6">
+                                <div class="p-3 bg-white rounded shadow-sm">
+                                    <h6 class="text-muted">OJO DERECHO (OD)</h6>
+                                    <p class="mb-1">Esfera: <strong>-2.75</strong></p>
+                                    <p class="mb-1">Cilindro: <strong>-0.75</strong></p>
+                                    <p class="mb-0">Eje: <strong>180°</strong></p>
+                                </div>
+                            </div>
+
+                            <!-- OJO IZQUIERDO -->
+                            <div class="col-md-6">
+                                <div class="p-3 bg-white rounded shadow-sm">
+                                    <h6 class="text-muted">OJO IZQUIERDO (OI)</h6>
+                                    <p class="mb-1">Esfera: <strong>-3.00</strong></p>
+                                    <p class="mb-1">Cilindro: <strong>-0.50</strong></p>
+                                    <p class="mb-0">Eje: <strong>175°</strong></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr />
+
+                        <div class="mb-2"><strong>Adición:</strong> +1.50 &nbsp;&nbsp; <strong>DP:</strong> 63 mm</div>
+
+                        <hr />
+
+                        <div>
+                            <h6 class="text-muted">Observaciones</h6>
+                            <p class="mb-0">
+                                Paciente refiere fatiga visual al trabajar en computadora. Se recomienda lentes con
+                                filtro de luz azul.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COMPRAS -->
+            <div *ngIf="seccionActiva === 'compras'">
+                <div class="card shadow-sm p-4">
+                    <h4 class="mb-4">
+                        <i class="bi bi-cart-check me-2"></i>
+                        Compras
+                    </h4>
+
+                    <div class="card border-0 bg-light p-3">
+                        <div class="d-flex justify-content-between mb-3">
+                            <strong>24 de junio de 2024</strong>
+                            <span class="badge bg-success">Entregado</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-2">
+                            <div>
+                                <i class="bi bi-eyeglasses me-2"></i>
+                                Oakley OX8046 <br />
+                                <small class="text-muted">Cantidad: 1</small>
+                            </div>
+                            <strong>$2,800</strong>
+                        </div>
+
+                        <hr />
+
+                        <div class="d-flex justify-content-between mb-2">
+                            <div>
+                                <i class="bi bi-box me-2"></i>
+                                Lentes Monofocales CR-39 <br />
+                                <small class="text-muted">Cantidad: 2</small>
+                            </div>
+                            <strong>$2,200</strong>
+                        </div>
+
+                        <hr />
+
+                        <div class="d-flex justify-content-between">
+                            <strong>Total</strong>
+                            <strong>$5,000</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ESTADO -->
+            <div *ngIf="seccionActiva === 'estado'">
+                <div class="card shadow-sm p-4">
+                    <!-- TÍTULO -->
+                    <h4 class="mb-4">
+                        <i class="bi bi-cash-coin me-2 text-success"></i>
+                        Estado de la cuenta
+                    </h4>
+
+                    <!-- CUENTAS ACTIVAS -->
+                    <div class="mb-5">
+                        <h6 class="text-muted mb-3">CUENTAS ACTIVAS</h6>
+
+                        <div class="card border-0 bg-light p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <strong>Lentes Progresivos Varilux - Diciembre 2025</strong>
+                                <span class="badge bg-warning text-dark">Pendiente</span>
+                            </div>
+
+                            <small class="text-muted">9 de diciembre de 2025</small>
+
+                            <div class="row mt-3">
+                                <div class="col-md-4">
+                                    <p class="mb-1 text-muted">Total</p>
+                                    <strong>$12,000</strong>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <p class="mb-1 text-muted">Pagado</p>
+                                    <strong class="text-success">$6,000 (50%)</strong>
+                                </div>
+
+                                <div class="col-md-4 text-end">
+                                    <strong class="text-danger">$6,000</strong>
+                                </div>
+                            </div>
+
+                            <!-- BARRA DE PROGRESO -->
+                            <div class="progress mt-3" style="height: 8px">
+                                <div class="progress-bar bg-primary" role="progressbar" style="width: 50%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- HISTORIAL DE PAGOS -->
+                    <div>
+                        <h6 class="text-muted mb-3">HISTORIAL DE PAGOS</h6>
+
+                        <div
+                            class="card border-0 bg-light p-3 mb-3 d-flex flex-row align-items-center justify-content-between"
+                        >
+                            <div class="d-flex align-items-center gap-3">
+                                <i class="bi bi-credit-card fs-4 text-success"></i>
+                                <div>
+                                    <strong>Anticipo - Lentes Progresivos</strong><br />
+                                    <small class="text-muted">9 dic 2025 · Tarjeta</small>
+                                </div>
+                            </div>
+                            <strong class="text-success">+$6,000</strong>
+                        </div>
+
+                        <div
+                            class="card border-0 bg-light p-3 mb-3 d-flex flex-row align-items-center justify-content-between"
+                        >
+                            <div class="d-flex align-items-center gap-3">
+                                <i class="bi bi-cash fs-4 text-success"></i>
+                                <div>
+                                    <strong>Pago total - Lentes Monofocales</strong><br />
+                                    <small class="text-muted">24 jun 2024 · Efectivo</small>
+                                </div>
+                            </div>
+                            <strong class="text-success">+$5,000</strong>
+                        </div>
+
+                        <div
+                            class="card border-0 bg-light p-3 mb-3 d-flex flex-row align-items-center justify-content-between"
+                        >
+                            <div class="d-flex align-items-center gap-3">
+                                <i class="bi bi-arrow-repeat fs-4 text-success"></i>
+                                <div>
+                                    <strong>Segundo pago - Lentes 2023</strong><br />
+                                    <small class="text-muted">19 may 2023 · Efectivo</small>
+                                </div>
+                            </div>
+                            <strong class="text-success">+$2,000</strong>
+                        </div>
+
+                        <div
+                            class="card border-0 bg-light p-3 d-flex flex-row align-items-center justify-content-between"
+                        >
+                            <div class="d-flex align-items-center gap-3">
+                                <i class="bi bi-cash-stack fs-4 text-success"></i>
+                                <div>
+                                    <strong>Anticipo - Lentes 2023</strong><br />
+                                    <small class="text-muted">14 may 2023 · Efectivo</small>
+                                </div>
+                            </div>
+                            <strong class="text-success">+$1,500</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

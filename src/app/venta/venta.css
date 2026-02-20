@@ -1,0 +1,40 @@
+.pos-header {
+  background: linear-gradient(135deg,#9f2f8c, #b84cff);
+  border-radius: 8px;
+}
+
+.section-title {
+  background-color: #b84cff;
+  color: black;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.btn-outline-purple {
+  border: 1px solid #b84cff;
+  color: #9f2f8c;
+}
+
+.btn-outline-purple:hover {
+  background-color: #9f2f8c;
+  color: black;
+}
+
+.btn-purple-light {
+  background-color: #9f2f8c;
+  color: black;
+  border: none;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-center {
+    display: block;
+    margin: 30px auto 0 auto;
+}

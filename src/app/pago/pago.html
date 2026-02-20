@@ -1,0 +1,74 @@
+<div class="container my-4 d-flex justify-content-center">
+    <div class="col-md-8">
+        <!-- ENCABEZADO -->
+        <div class="card shadow-sm mb-4">
+            <div class="plan-header d-flex justify-content-between align-items-center px-4 py-2">
+                <h5 class="mb-0 text-black">Plan de Pagos</h5>
+                <span class="text-black fw-bold">Óptica JOMA</span>
+            </div>
+        </div>
+        <div class="row mb-4">
+            <div class="col-md-6">
+                <div class="card shadow-sm p-3">
+                    <h6 class="section-title">Número de pagos</h6>
+
+                    <div class="form-check plan-option d-flex align-items-center">
+                        <input type="radio" class="form-check-input me-3" name="pagos">
+                        <label class="form-check-label mb-0">3 PAGOS</label>
+                    </div>
+                    
+                    <div class="form-check plan-option d-flex align-items-center">
+                        <input type="radio" class="form-check-input me-3" name="pagos">
+                        <label class="form-check-label mb-0">4 PAGOS</label>
+                    </div>
+                    
+                    <div class="form-check plan-option d-flex align-items-center">
+                        <input type="radio" class="form-check-input me-3" name="pagos">
+                        <label class="form-check-label mb-0">6 PAGOS</label>
+                    </div>
+                    
+                    <div class="form-check plan-option d-flex align-items-center">
+                        <input type="radio" class="form-check-input me-3" name="pagos">
+                        <label class="form-check-label mb-0">9 PAGOS</label>
+                    </div>
+                    
+                    <div class="form-check plan-option d-flex align-items-center">
+                        <input type="radio" class="form-check-input me-3" name="pagos">
+                        <label class="form-check-label mb-0">12 PAGOS</label>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card shadow-sm p-3">
+                    <h6 class="section-title">Frecuencia</h6>
+
+                    <div class="form-check plan-option active">
+                        <input type="radio" class="form-check-input" name="frecuencia" />
+                        <label class="form-check-label">Semanal</label>
+                    </div>
+
+                    <div class="form-check plan-option">
+                        <input type="radio" class="form-check-input" name="frecuencia" />
+                        <label class="form-check-label">
+                            Quincenal
+                            <i class="bi bi-calendar ms-2"></i>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card shadow-sm p-4 mb-4 text-center">
+            <h6 class="section-title">Simulador de Plan</h6>
+
+            <p class="mb-2">El cliente deberá pagar</p>
+
+            <h2 class="text-purple fw-bold">$500.00</h2>
+
+            <p class="mb-0">cada <span class="text-purple fw-semibold">Viernes</span></p>
+        </div>
+        <div class="d-flex justify-content-between mt-4">
+            <button class="btn btn-danger px-4" routerLink="/venta">Cancelar</button>
+            <button class="btn btn-purple-light px-4" routerLink="/caja">Generar plan</button>
+        </div>
+    </div>
+</div>
