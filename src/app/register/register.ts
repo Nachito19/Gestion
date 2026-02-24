@@ -1,10 +1,12 @@
 import { Component } from '@angular/core';
+import { RouterModule } from "@angular/router";
 
 @Component({
+  standalone: true,
   selector: 'app-register',
-  imports: [],
+  imports: [RouterModule],
   templateUrl: './register.html',
-  styleUrl: './register.css',
+  styleUrls: ['./register.css'],
 })
 export class Register {
 
