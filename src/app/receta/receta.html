@@ -1,8 +1,7 @@
 <div class="container my-4">
-   <div class="card shadow-lg border border-2 rounded-4 p-4" 
-     style="border-color: #d8b4f8;">
+    <div class="card shadow-lg border border-2 rounded-4 p-4" style="border-color: #d8b4f8">
         <div class="receta-header d-flex justify-content-between align-items-center">
-            <span class="badge bg-light text-dark">19/09/25</span>
+            <input type="date" class="form-control w-auto" [(ngModel)]="fechaActual" />
 
             <div class="text-end text-white">
                 <h5 class="mb-0">Óptica JOMA</h5>
@@ -36,25 +35,35 @@
         </div>
         <div class="section-title mt-4">GRADUACIÓN</div>
 
-        <div class="mb-3">
-            <div class="form-check form-check-inline">
-                <input class="form-check-input" type="radio" name="tipo" />
-                <label class="form-check-label">Miopía</label>
+        <div class="row mt-3">
+            <div class="col-md-3">
+                <div class="form-check w-100">
+                    <input class="form-check-input" type="radio" name="tipo" id="miopia" />
+                    <label class="form-check-label w-100" for="miopia"> Miopía </label>
+                </div>
             </div>
-            <div class="form-check form-check-inline">
-                <input class="form-check-input" type="radio" name="tipo" />
-                <label class="form-check-label">Astigmatismo</label>
+
+            <div class="col-md-3">
+                <div class="form-check w-100">
+                    <input class="form-check-input" type="radio" name="tipo" id="astigmatismo" />
+                    <label class="form-check-label w-100" for="astigmatismo"> Astigmatismo </label>
+                </div>
             </div>
-            <div class="form-check form-check-inline">
-                <input class="form-check-input" type="radio" name="tipo" />
-                <label class="form-check-label">Hipermetropía</label>
+
+            <div class="col-md-3">
+                <div class="form-check w-100">
+                    <input class="form-check-input" type="radio" name="tipo" id="hiper" />
+                    <label class="form-check-label w-100" for="hiper"> Hipermetropía </label>
+                </div>
             </div>
-            <div class="form-check form-check-inline">
-                <input class="form-check-input" type="radio" name="tipo" />
-                <label class="form-check-label">Presbicia</label>
+
+            <div class="col-md-3">
+                <div class="form-check w-100">
+                    <input class="form-check-input" type="radio" name="tipo" id="presbicia" />
+                    <label class="form-check-label w-100" for="presbicia"> Presbicia </label>
+                </div>
             </div>
         </div>
-
         <table class="table table-bordered text-center">
             <thead class="table-light">
                 <tr>
@@ -128,7 +137,7 @@
             <div class="col-md-6">
                 <label>B. Progresivo:</label>
                 <input type="text" class="form-control" />
-            </div> 
+            </div>
             <div class="col-md-6">
                 <label>Filtro Solar</label>
                 <input type="text" class="form-control" />
@@ -141,7 +150,6 @@
                 <label>C/ Adicional</label>
                 <input type="text" class="form-control" />
             </div>
-          
         </div>
 
         <div class="section-title mt-4">PAGO</div>
@@ -165,14 +173,13 @@
             </tbody>
         </table>
         <div class="col-md-12">
-                <label class="form-label">x:</label>
-                <input type="text" class="form-control" />
+            <label class="form-label">x:</label>
+            <input type="text" class="form-control" />
         </div>
 
         <div class="d-flex justify-content-center gap-4 mt-4">
-            <button class="btn btn-success  px-4">Crear</button>
-            <button class="btn btn-primary  px-4">Guardar</button>
+            <button class="btn btn-success px-4">Crear</button>
+            <button class="btn btn-primary px-4" routerLink="/clientes">Guardar</button>
         </div>
-
     </div>
 </div>

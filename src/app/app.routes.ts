@@ -8,6 +8,7 @@ import { Venta } from './venta/venta';
 import { Pago } from './pago/pago';
 import { Caja } from './caja/caja';
 import { Ticket } from './ticket/ticket';
+import { Clientes } from './clientes/clientes';
 
 export const routes: Routes = [
   { path: '', component: Login },
@@ -20,6 +21,7 @@ export const routes: Routes = [
   { path: 'pago', component: Pago },
   { path: 'caja', component: Caja },
   { path: 'ticket', component: Ticket },
+  { path: 'clientes', component: Clientes },
   
 
 ];

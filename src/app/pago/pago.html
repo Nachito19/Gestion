@@ -8,55 +8,63 @@
             </div>
         </div>
         <div class="row mb-4">
+            <!-- COLUMNA 1 -->
             <div class="col-md-6">
                 <div class="card shadow-sm p-3">
                     <h6 class="section-title">Número de pagos</h6>
-
                     <div class="form-check plan-option d-flex align-items-center">
-                        <input type="radio" class="form-check-input me-3" name="pagos">
+                        <input type="radio" class="form-check-input me-3" name="pagos" />
+                        <label class="form-check-label mb-0">PAGAR TODO</label>
+                    </div>
+                    <div class="form-check plan-option d-flex align-items-center">
+                        <input type="radio" class="form-check-input me-3" name="pagos" />
                         <label class="form-check-label mb-0">3 PAGOS</label>
                     </div>
-                    
                     <div class="form-check plan-option d-flex align-items-center">
-                        <input type="radio" class="form-check-input me-3" name="pagos">
+                        <input type="radio" class="form-check-input me-3" name="pagos" />
                         <label class="form-check-label mb-0">4 PAGOS</label>
                     </div>
-                    
                     <div class="form-check plan-option d-flex align-items-center">
-                        <input type="radio" class="form-check-input me-3" name="pagos">
+                        <input type="radio" class="form-check-input me-3" name="pagos" />
                         <label class="form-check-label mb-0">6 PAGOS</label>
                     </div>
-                    
                     <div class="form-check plan-option d-flex align-items-center">
-                        <input type="radio" class="form-check-input me-3" name="pagos">
+                        <input type="radio" class="form-check-input me-3" name="pagos" />
                         <label class="form-check-label mb-0">9 PAGOS</label>
-                    </div>
-                    
-                    <div class="form-check plan-option d-flex align-items-center">
-                        <input type="radio" class="form-check-input me-3" name="pagos">
-                        <label class="form-check-label mb-0">12 PAGOS</label>
                     </div>
                 </div>
             </div>
+
+            <!-- COLUMNA 2 -->
             <div class="col-md-6">
                 <div class="card shadow-sm p-3">
                     <h6 class="section-title">Frecuencia</h6>
 
-                    <div class="form-check plan-option active">
-                        <input type="radio" class="form-check-input" name="frecuencia" />
-                        <label class="form-check-label">Semanal</label>
+                    <!-- SEMANAL -->
+                    <div class="form-check plan-option mb-2">
+                        <input type="radio" class="form-check-input" name="frecuencia" id="semanal" />
+                        <label class="form-check-label" for="semanal">Semanal</label>
                     </div>
 
-                    <div class="form-check plan-option">
-                        <input type="radio" class="form-check-input" name="frecuencia" />
-                        <label class="form-check-label">
-                            Quincenal
-                            <i class="bi bi-calendar ms-2"></i>
-                        </label>
+                    <div class="mb-3">
+                        <label class="form-label">Fecha de inicio (Semanal)</label>
+                        <input type="date" class="form-control" />
+                    </div>
+
+                    <!-- QUINCENAL -->
+                    <div class="form-check plan-option mb-2">
+                        <input type="radio" class="form-check-input" name="frecuencia" id="quincenal" />
+                        <label class="form-check-label" for="quincenal"> Quincenal </label>
+                    </div>
+
+                    <div>
+                        <label class="form-label">Fecha de inicio (Quincenal)</label>
+                        <input type="date" class="form-control" />
                     </div>
                 </div>
             </div>
         </div>
+
         <div class="card shadow-sm p-4 mb-4 text-center">
             <h6 class="section-title">Simulador de Plan</h6>
 
